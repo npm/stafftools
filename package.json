@@ -37,7 +37,7 @@
     "semver": "^7.3.7",
     "serialize-error": "^13.0.0",
     "single-line-log": "^1.1.2",
-    "string-width": "^8.0.0",
+    "string-width": "^9.0.0",
     "which": "^6.0.0",
     "yargs": "^18.0.0"
   },

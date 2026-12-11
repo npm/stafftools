@@ -1,5 +1,6 @@
 import t from 'tap'
 import { spawnSync } from 'child_process'
+import { homedir } from 'os'
 import { dirname, resolve, sep, join } from 'path'
 import { fileURLToPath } from 'url'
 import * as utils from '../lib/gh/yargs/utils.mjs'
@@ -7,7 +8,7 @@ import * as utils from '../lib/gh/yargs/utils.mjs'
 t.cleanSnapshot = (s) =>
   s
     .replace(/(--limit.*\[default: )(\d+)/g, '$1$NUM_CORES')
-    .split(process.env.HOME + sep)
+    .split(homedir() + sep)
     .join('$HOME/')
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')

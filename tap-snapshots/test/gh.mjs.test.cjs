@@ -102,7 +102,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help closed-pending-release > must match snapshot 1`] = `
@@ -135,7 +135,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help closed-pending-release remove-label > must match snapshot 1`] = `
@@ -166,7 +166,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help dependabot > must match snapshot 1`] = `
@@ -203,7 +203,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help dependabot comment > must match snapshot 1`] = `
@@ -232,7 +232,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help dependabot merge > must match snapshot 1`] = `
@@ -264,7 +264,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help dependabot pr-engines > must match snapshot 1`] = `
@@ -292,7 +292,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help dependabot remove-label > must match snapshot 1`] = `
@@ -321,7 +321,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help dependabot rerun-failed-workflows > must match snapshot 1`] = `
@@ -350,7 +350,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help dependabot review > must match snapshot 1`] = `
@@ -379,7 +379,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help dependabot trigger-ci > must match snapshot 1`] = `
@@ -407,7 +407,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 
 Examples:
   npx -p @npmcli/stafftools@latest gh template-oss trigger-ci  Trigger CI for template-oss PRs without definitive status (excludes SUCCESS and FAILURE by default)
@@ -454,7 +454,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help graphql add-template-oss > must match snapshot 1`] = `
@@ -485,7 +485,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help graphql clone > must match snapshot 1`] = `
@@ -515,7 +515,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help graphql comment > must match snapshot 1`] = `
@@ -542,7 +542,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help graphql delete-branches > must match snapshot 1`] = `
@@ -572,7 +572,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help graphql merge > must match snapshot 1`] = `
@@ -602,7 +602,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help graphql metrics > must match snapshot 1`] = `
@@ -628,7 +628,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help graphql pr-engines > must match snapshot 1`] = `
@@ -654,7 +654,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help graphql publish-release > must match snapshot 1`] = `
@@ -683,7 +683,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help graphql publish-repo > must match snapshot 1`] = `
@@ -714,7 +714,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help graphql pull > must match snapshot 1`] = `
@@ -744,7 +744,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help graphql remove-label > must match snapshot 1`] = `
@@ -771,7 +771,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help graphql repo-settings > must match snapshot 1`] = `
@@ -798,7 +798,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help graphql rerun-failed-workflows > must match snapshot 1`] = `
@@ -825,7 +825,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help graphql review > must match snapshot 1`] = `
@@ -852,7 +852,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help graphql set-secret > must match snapshot 1`] = `
@@ -882,7 +882,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help graphql template-oss-fix > must match snapshot 1`] = `
@@ -912,7 +912,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help graphql trigger-ci > must match snapshot 1`] = `
@@ -938,7 +938,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 
 Examples:
   npx -p @npmcli/stafftools@latest gh template-oss trigger-ci  Trigger CI for template-oss PRs without definitive status (excludes SUCCESS and FAILURE by default)
@@ -970,7 +970,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help pending-release > must match snapshot 1`] = `
@@ -1010,7 +1010,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help pending-release comment > must match snapshot 1`] = `
@@ -1041,7 +1041,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help pending-release merge > must match snapshot 1`] = `
@@ -1075,7 +1075,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help pending-release pr-engines > must match snapshot 1`] = `
@@ -1105,7 +1105,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help pending-release publish-release > must match snapshot 1`] = `
@@ -1138,7 +1138,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help pending-release remove-label > must match snapshot 1`] = `
@@ -1169,7 +1169,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help pending-release rerun-failed-workflows > must match snapshot 1`] = `
@@ -1200,7 +1200,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help pending-release review > must match snapshot 1`] = `
@@ -1231,7 +1231,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help pending-release trigger-ci > must match snapshot 1`] = `
@@ -1261,7 +1261,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 
 Examples:
   npx -p @npmcli/stafftools@latest gh template-oss trigger-ci  Trigger CI for template-oss PRs without definitive status (excludes SUCCESS and FAILURE by default)
@@ -1303,7 +1303,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help pull-requests comment > must match snapshot 1`] = `
@@ -1334,7 +1334,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help pull-requests merge > must match snapshot 1`] = `
@@ -1368,7 +1368,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help pull-requests pr-engines > must match snapshot 1`] = `
@@ -1398,7 +1398,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help pull-requests remove-label > must match snapshot 1`] = `
@@ -1429,7 +1429,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help pull-requests rerun-failed-workflows > must match snapshot 1`] = `
@@ -1460,7 +1460,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help pull-requests review > must match snapshot 1`] = `
@@ -1491,7 +1491,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help pull-requests trigger-ci > must match snapshot 1`] = `
@@ -1521,7 +1521,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 
 Examples:
   npx -p @npmcli/stafftools@latest gh template-oss trigger-ci  Trigger CI for template-oss PRs without definitive status (excludes SUCCESS and FAILURE by default)
@@ -1561,7 +1561,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help repos add-template-oss > must match snapshot 1`] = `
@@ -1594,7 +1594,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help repos clone > must match snapshot 1`] = `
@@ -1626,7 +1626,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help repos delete-branches > must match snapshot 1`] = `
@@ -1658,7 +1658,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help repos metrics > must match snapshot 1`] = `
@@ -1686,7 +1686,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help repos publish-repo > must match snapshot 1`] = `
@@ -1719,7 +1719,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help repos pull > must match snapshot 1`] = `
@@ -1751,7 +1751,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help repos repo-settings > must match snapshot 1`] = `
@@ -1780,7 +1780,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help repos set-secret > must match snapshot 1`] = `
@@ -1812,7 +1812,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help template-oss > must match snapshot 1`] = `
@@ -1850,7 +1850,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help template-oss comment > must match snapshot 1`] = `
@@ -1879,7 +1879,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help template-oss merge > must match snapshot 1`] = `
@@ -1911,7 +1911,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help template-oss pr-engines > must match snapshot 1`] = `
@@ -1939,7 +1939,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help template-oss remove-label > must match snapshot 1`] = `
@@ -1968,7 +1968,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help template-oss rerun-failed-workflows > must match snapshot 1`] = `
@@ -1997,7 +1997,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help template-oss review > must match snapshot 1`] = `
@@ -2026,7 +2026,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help template-oss template-oss-fix > must match snapshot 1`] = `
@@ -2058,7 +2058,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 `
 
 exports[`test/gh.mjs TAP all commands help template-oss trigger-ci > must match snapshot 1`] = `
@@ -2086,7 +2086,7 @@ Global Options:
 Other Options:
       --help     Show help  [boolean]
       --version  Show version number  [boolean]
-      --config   Path to JSON config file
+      --config   Path to config file
 
 Examples:
   npx -p @npmcli/stafftools@latest gh template-oss trigger-ci  Trigger CI for template-oss PRs without definitive status (excludes SUCCESS and FAILURE by default)

@@ -42,7 +42,7 @@ const templateKeys = Object.keys(globalTemplates)
 const options = {
   cwd: {
     alias: 'c',
-    default: resolve(process.env.HOME, 'projects'),
+    default: resolve(os.homedir(), 'projects'),
     desc: 'base directory to run filesystem related commands',
     type: 'string',
     // cwd can be explicitly set to null for commands that dont require a fs

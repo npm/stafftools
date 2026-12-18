@@ -1,5 +1,13 @@
 # Changelog
 
+## [3.2.2](https://github.com/npm/stafftools/compare/v3.2.1...v3.2.2) (2026-12-18)
+### Bug Fixes
+* [`64e8deb`](https://github.com/npm/stafftools/commit/64e8debd69fed194f7b580803aa3248c3608acc2) [#203](https://github.com/npm/stafftools/pull/203) pass unquoted repo names to gh workers on Windows (#203) (@nkolev92)
+* [`d0c38c4`](https://github.com/npm/stafftools/commit/d0c38c479beded68fee6fc3279a5fa64c0f0edf7) [#195](https://github.com/npm/stafftools/pull/195) support running gh workers on Windows (#195) (@nkolev92)
+### Chores
+* [`22b8d8d`](https://github.com/npm/stafftools/commit/22b8d8d88c91fe627e945022b3e44c04cfc9732a) [#188](https://github.com/npm/stafftools/pull/188) update help snapshots for yargs 18.2.1 (#188) (@nkolev92, @Copilot)
+* [`febb1a8`](https://github.com/npm/stafftools/commit/febb1a875e8145c1bdc190dccc43ae17df593e47) [#200](https://github.com/npm/stafftools/pull/200) bump @npmcli/template-oss from 5.2.1 to 5.3.0 (@jeffkl, @Copilot)
+
 ## [3.2.1](https://github.com/npm/stafftools/compare/v3.2.0...v3.2.1) (2026-12-08)
 ### Bug Fixes
 * [`d2bd053`](https://github.com/npm/stafftools/commit/d2bd0535d968f846038fba3316c1d9dc3579e3f1) [#187](https://github.com/npm/stafftools/pull/187) use long workspace flags in template-oss-fix (#187) (@nkolev92, @Copilot)

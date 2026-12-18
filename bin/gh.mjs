@@ -201,5 +201,6 @@ run({ render, ...argv })
   .catch((err) => {
     render.outputError('')
     render.outputError(err.noStack ? err.message : err)
-    process.exit(err.code ?? 1)
+    // err.code can be a string (eg ENOENT) which process.exit rejects
+    process.exit(Number.isInteger(err.code) ? err.code : 1)
   })

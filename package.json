@@ -37,7 +37,7 @@
     "serialize-error": "^13.0.0",
     "single-line-log": "^1.1.2",
     "string-width": "^9.0.0",
-    "which": "^6.0.0",
+    "which": "^7.0.0",
     "yargs": "^18.2.1"
   },
   "devDependencies": {
@@ -51,7 +51,7 @@
     "lib/"
   ],
   "engines": {
-    "node": "^24.11.0 || >=26.0.0"
+    "node": "^24.15.0 || >=26.0.0"
   },
   "prettier": {
     "semi": false,

@@ -1,5 +1,18 @@
 # Changelog
 
+## [3.2.3](https://github.com/npm/stafftools/compare/v3.2.2...v3.2.3) (2026-12-19)
+### Bug Fixes
+* [`26a86a5`](https://github.com/npm/stafftools/commit/26a86a565911e3c9e2fea2ff73a515ef8d1f23d4) [#204](https://github.com/npm/stafftools/pull/204) support worker confirmation prompt on Windows (#204) (@nkolev92)
+### Dependencies
+* [`f14d1dd`](https://github.com/npm/stafftools/commit/f14d1dd385932b0baf1cc700d592070166dad994) [#181](https://github.com/npm/stafftools/pull/181) bump which from 6.0.1 to 7.0.0 (#181) (@dependabot[bot], @nkolev92, @Copilot)
+* [`f94b52b`](https://github.com/npm/stafftools/commit/f94b52bda96f001ba52e8a36c2f8cedd8bfbc87c) [#190](https://github.com/npm/stafftools/pull/190) bump graphql from 16.15.0 to 17.1.0 (#190)
+* [`a736137`](https://github.com/npm/stafftools/commit/a7361371e91fe67ec927aaea8e084c1d0859e114) [#193](https://github.com/npm/stafftools/pull/193) bump string-width from 8.3.0 to 9.0.0 (#193)
+* [`f3410b9`](https://github.com/npm/stafftools/commit/f3410b9a7fbf67ce0c1cfb19a6e6c68f404cbded) [#194](https://github.com/npm/stafftools/pull/194) bump chalk from 5.6.2 to 6.0.1 (#194)
+* [`7ef2775`](https://github.com/npm/stafftools/commit/7ef2775b99a0e05fda4358372b13c65a90085101) [#202](https://github.com/npm/stafftools/pull/202) bump minimatch from 10.2.6 to 11.0.18 (#202)
+### Chores
+* [`75ab11b`](https://github.com/npm/stafftools/commit/75ab11bdccadecfa04249962a59006661c71d371) [#182](https://github.com/npm/stafftools/pull/182) bump @npmcli/eslint-config from 6.0.1 to 7.0.0 (#182) (@dependabot[bot])
+* [`11a6ad6`](https://github.com/npm/stafftools/commit/11a6ad697e6491b664599ab3157ea274cddb9c46) [#201](https://github.com/npm/stafftools/pull/201) bump @npmcli/template-oss from 5.3.0 to 5.4.0 (#201) (@dependabot[bot])
+
 ## [3.2.2](https://github.com/npm/stafftools/compare/v3.2.1...v3.2.2) (2026-12-18)
 ### Bug Fixes
 * [`64e8deb`](https://github.com/npm/stafftools/commit/64e8debd69fed194f7b580803aa3248c3608acc2) [#203](https://github.com/npm/stafftools/pull/203) pass unquoted repo names to gh workers on Windows (#203) (@nkolev92)
